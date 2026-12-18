@@ -1,2 +1,0 @@
-ursina>=7.0.0
-opensimplex>=0.4.5
